@@ -1,8 +1,8 @@
 [Begin Licence]
 #Licence for AxonIvy Axon Ivy Engine (Enterprise Edition)
-#Tue Mar 31 09:58:01 CEST 2026
-licence.keyversion=axonivy/14000
-licence.number=XLSEE-19D4-2E64-9A7U
+#Tue Dec 22 13:41:48 UTC 2026
+licence.keyversion=axonivy/15000
+licence.number=XLSEE-1A29-DFC9-DB5D
 licence.type=Enterprise Edition
 licence.valid.until=2030-11-05
 licencee.individual=reto.weiss@axonivy.com
@@ -14,5 +14,5 @@ server.sessions.limit=0
 server.users.limit=0
 [End Licence]
 [Begin Signature]
-MCwCFCoGgIl3iMfBu6dzxy9uM45Xcb9VAhQbsB0XqKHxh9OpGgp/oLfwUEedGA==
+MC0CFQCBmUU3yBH3dMRI8REAvCdKpMHc8AIUUUqy9CdL3tuNm0ol2FyvgL2MDKA=
 [End Signature]
