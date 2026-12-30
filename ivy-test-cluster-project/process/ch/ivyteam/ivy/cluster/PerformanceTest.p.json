@@ -147,7 +147,7 @@
             "kind" : "ANY",
             "stmt" : [
               "SELECT *",
-              "FROM   INFORMATION_SCHEMA.SYSTEM_TABLES"
+              "FROM   INFORMATION_SCHEMA.TABLES"
             ]
           }
         },

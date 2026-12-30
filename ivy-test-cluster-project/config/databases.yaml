@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://json-schema.axonivy.com/15.1-dev/config/databases.json
 Databases:
   AnyIvySystemDb:
-    Url: jdbc:hsqldb:mem:Test
-    Driver: org.hsqldb.jdbcDriver
+    Url: jdbc:h2:mem:Test;DB_CLOSE_DELAY=-1
+    Driver: org.h2.Driver
     UserName: ''
     MaxConnections: 50
